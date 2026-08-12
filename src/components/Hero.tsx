@@ -229,7 +229,7 @@ export default function Hero() {
             <div className="absolute inset-0 rounded-full bg-luxuryGold/5 blur-md" />
             {/* Initials */}
             <span className="relative font-display text-4xl font-bold text-gold-gradient sm:text-6xl">
-              MS
+              MA
             </span>
           </div>
         </motion.div>

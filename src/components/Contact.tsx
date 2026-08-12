@@ -165,6 +165,7 @@ export default function Contact() {
                   name="access_key"
                   value="00ced8f8-c9c2-4c18-a06f-f4c6118985d8"
                 />
+                  <input type="hidden" name="to" value={profile.email} />
 
                 <div>
                   <label
